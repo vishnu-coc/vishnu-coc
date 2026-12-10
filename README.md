@@ -1,12 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:13402b,100:1f6f4a&height=230&section=header&text=Vishnu%20R&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Flutter%20Developer%20%E2%80%A2%20FastAPI%20%E2%80%A2%20AI%20%2F%20RAG&descAlignY=62&descSize=20&stroke=5ED6A0&strokeWidth=1" alt="Vishnu R" />
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5ED6A0&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=45&lines=Building+cross-platform+apps+for+Android+%26+iOS;Flutter+%E2%80%A2+BLoC+%E2%80%A2+WebRTC+%E2%80%A2+Firebase;FastAPI+backends+%26+RAG+pipelines;Clean+architecture.+Production-ready+code.;Open+to+Flutter+developer+roles+%F0%9F%9A%80" alt="Typing intro" />
-  </a>
+  <img src="./assets/header.svg" width="100%" alt="Vishnu R · Flutter Developer" />
 </p>
 
 <p align="center">
